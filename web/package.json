@@ -1,0 +1,25 @@
+{
+  "name": "pokemon-capsule-works",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "predev": "node scripts/build-mobile-edition.mjs --dev",
+    "build": "vite build && node scripts/build-mobile-edition.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "sync": "node scripts/sync-collection.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "fflate": "^0.8.3",
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "vite": "^6.1.0"
+  }
+}
